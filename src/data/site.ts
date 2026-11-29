@@ -102,7 +102,7 @@ export const SITE_CONFIG: SiteConfig = {
   socialLinks: [
     {
       name: "Facebook",
-      href: "https://facebook.com/payzeroenergy",
+      href: "https://www.facebook.com/profile.php?id=61587335047422",
       platform: "facebook",
       ariaLabel: "Follow Payzero on Facebook",
     },
@@ -120,7 +120,7 @@ export const SITE_CONFIG: SiteConfig = {
     },
     {
       name: "Instagram",
-      href: "https://instagram.com/payzeroenergy",
+      href: "https://www.instagram.com/pay_zero_energy_expert/",
       platform: "instagram",
       ariaLabel: "Follow Payzero on Instagram",
     },
