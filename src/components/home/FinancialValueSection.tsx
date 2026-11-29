@@ -100,7 +100,7 @@ export const FinancialValueSection: React.FC = () => {
           {/* Action CTAs */}
           <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
             <Button
-              href="#contact"
+              href="/contact"
               variant="primary"
               size="lg"
               className="bg-[#102B50] text-white hover:bg-[#0B1F3A] border-none justify-center font-bold shadow-md"
@@ -158,7 +158,7 @@ export const FinancialValueSection: React.FC = () => {
                       <span>•</span>
                       <span>{item.tag}</span>
                     </div>
-                    <div className="font-heading text-xs font-bold text-[#102B50] tracking-wide">
+                    <div className="font-primary text-xs font-bold text-[#102B50] tracking-wide">
                       {item.title}
                     </div>
                   </div>

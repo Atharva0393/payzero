@@ -1,33 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans, Inter, JetBrains_Mono } from "next/font/google";
+import "@fontsource/open-sauce-sans/300.css";
+import "@fontsource/open-sauce-sans/400.css";
+import "@fontsource/open-sauce-sans/400-italic.css";
+import "@fontsource/open-sauce-sans/500.css";
+import "@fontsource/open-sauce-sans/600.css";
+import "@fontsource/open-sauce-sans/600-italic.css";
+import "@fontsource/open-sauce-sans/700.css";
+import "@fontsource/open-sauce-sans/800.css";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import FloatingContactSidebar from "@/components/layout/FloatingContactSidebar";
 import SolarCursor from "@/components/ui/SolarCursor";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/data/site";
 import { getWebSiteSchema, getOrganizationSchema } from "@/lib/schema";
-
-const headingFont = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  variable: "--font-heading-sans",
-  display: "swap",
-  weight: ["500", "600", "700", "800"],
-});
-
-const bodyFont = Inter({
-  subsets: ["latin"],
-  variable: "--font-body-sans",
-  display: "swap",
-  weight: ["400", "500", "600"],
-});
-
-const monoFont = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-code-mono",
-  display: "swap",
-  weight: ["400", "500"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -116,15 +103,16 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${headingFont.variable} ${bodyFont.variable} ${monoFont.variable} antialiased`}
+      className="antialiased"
     >
       <head>
         <JsonLd data={websiteSchema} />
         <JsonLd data={organizationSchema} />
       </head>
-      <body className="min-h-screen flex flex-col bg-[var(--bg-primary)] text-[var(--text-primary)]">
+      <body className="min-h-screen flex flex-col bg-[var(--bg-primary)] text-[var(--text-primary)] font-primary">
         <SolarCursor />
         <Header />
+        <FloatingContactSidebar />
         <main className="flex-1 w-full">{children}</main>
         <Footer />
       </body>

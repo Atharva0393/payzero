@@ -61,7 +61,7 @@ const PROCESS_STEPS: ProcessStep[] = [
   },
   {
     number: "03",
-    title: "Production",
+    title: "Procurement",
     description: "Quality Components Built for Long-term Performance.",
     icon: (
       <svg
@@ -162,11 +162,6 @@ export const ProcessSection: React.FC = () => {
     <section id="process" className="py-20 sm:py-28 lg:py-32 border-b border-[#E8D8A5]/60 relative">
       {/* Section Header */}
       <div className="max-w-3xl mx-auto text-center space-y-4 mb-14 sm:mb-16 lg:mb-20">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-xs font-mono tracking-widest uppercase font-semibold">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-          OUR APPROACH
-        </div>
-
         <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
           Our Work Process
         </h2>
@@ -212,11 +207,10 @@ export const ProcessSection: React.FC = () => {
       {/* Action / Next Step Link */}
       <div className="mt-12 sm:mt-16 text-center">
         <Link
-          href="#contact"
+          href="/contact"
           className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#102B50] text-white hover:bg-[#0B1F3A] text-sm font-semibold transition-all duration-200 shadow-md hover:shadow-lg group"
         >
           <span>Schedule a Free Site Survey</span>
-          <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
         </Link>
       </div>
     </section>

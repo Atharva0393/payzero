@@ -7,6 +7,7 @@ import ApproachSection from "@/components/home/ApproachSection";
 import FoundationalPreview from "@/components/home/FoundationalPreview";
 import FinancialValueSection from "@/components/home/FinancialValueSection";
 import EpcServicesSection from "@/components/home/EpcServicesSection";
+import WhyChoosePayzeroSection from "@/components/home/WhyChoosePayzeroSection";
 import SolarSavingsCalculator from "@/components/home/SolarSavingsCalculator";
 import ProcessSection from "@/components/home/ProcessSection";
 import MetricsBar from "@/components/home/MetricsBar";
@@ -68,7 +69,6 @@ export default function HomePage() {
               </div>
               <div className="relative z-10 inline-flex items-center gap-2 text-xs font-mono font-bold text-[#102B50] group-hover:text-[#EAA900] group-hover:translate-x-1 transition-all">
                 <span>Explore Solar Solutions</span>
-                <span>→</span>
               </div>
             </Link>
 
@@ -96,7 +96,6 @@ export default function HomePage() {
               </div>
               <div className="relative z-10 inline-flex items-center gap-2 text-xs font-mono font-bold text-[#102B50] group-hover:text-[#EAA900] group-hover:translate-x-1 transition-all">
                 <span>Explore 6-Step EPC Process</span>
-                <span>→</span>
               </div>
             </Link>
 
@@ -124,13 +123,15 @@ export default function HomePage() {
               </div>
               <div className="relative z-10 inline-flex items-center gap-2 text-xs font-mono font-bold text-[#102B50] group-hover:text-[#EAA900] group-hover:translate-x-1 transition-all">
                 <span>View Featured Projects</span>
-                <span>→</span>
               </div>
             </Link>
           </div>
         </section>
 
-        {/* 6. Solar Savings and EMI Calculator */}
+        {/* 6. Why Choose Payzero */}
+        <WhyChoosePayzeroSection />
+
+        {/* 7. Solar Savings and EMI Calculator */}
         <SolarSavingsCalculator />
 
         {/* 7. Our Work Process (6-Step Installation Journey) */}

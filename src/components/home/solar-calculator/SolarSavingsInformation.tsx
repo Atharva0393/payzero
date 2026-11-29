@@ -221,10 +221,10 @@ export const SolarSavingsInformation: React.FC<SolarSavingsInformationProps> = (
             size="lg"
             className="w-full sm:w-auto bg-[#102B50] text-white hover:bg-[#0B1F3A] border-none font-bold justify-center shadow-md"
           >
-            Call Solar Expert →
+            Call Solar Expert
           </Button>
           <Button
-            href="#contact"
+            href="/contact"
             variant="secondary"
             size="lg"
             className="w-full sm:w-auto bg-[#FFF0B8] text-[#102B50] border-[#E8D8A5] hover:bg-[#FFE899] font-bold justify-center"

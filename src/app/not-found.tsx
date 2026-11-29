@@ -36,7 +36,6 @@ export default function NotFound() {
               className="inline-flex items-center gap-2 px-7 py-3 text-sm sm:text-base font-semibold text-white bg-[#102B50] hover:bg-[#0B1F3A] rounded-full shadow-md transition-all duration-200"
             >
               <span>Return Home</span>
-              <span className="text-base leading-none">→</span>
             </Link>
           </div>
         </div>

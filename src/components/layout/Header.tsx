@@ -46,6 +46,11 @@ export const Header: React.FC = () => {
         setIsDarkSection(false);
         return;
       }
+      if (pathname === "/contact" || pathname === "/privacy" || pathname === "/terms") {
+        setActiveSectionIndex(-1);
+        setIsDarkSection(false);
+        return;
+      }
 
       // On Homepage ("/") - It is the homepage, so no subpage tab is active
       if (pathname === "/") {
@@ -104,9 +109,11 @@ export const Header: React.FC = () => {
           <div className="flex items-center z-10">
             <Logo
               variant={isDarkSection ? "white" : "navy"}
-              size="md"
+              size="custom"
+              width={73}
+              height={53}
               priority={true}
-              imageClassName="h-9 sm:h-11 w-auto"
+              imageClassName="h-11 sm:h-[53px] w-auto"
               className="transition-transform duration-300 group-hover:scale-[1.02]"
             />
           </div>
@@ -127,7 +134,7 @@ export const Header: React.FC = () => {
           {/* Top-Right: Consultation Button */}
           <div className="hidden md:flex items-center justify-end z-10">
             <Link
-              href="#contact"
+              href="/contact"
               className={`inline-flex items-center gap-1.5 px-5 py-2 text-sm font-medium rounded-full transition-all duration-300 focus:outline-none ${
                 isDarkSection
                   ? "text-white bg-white/10 hover:bg-white/20 border border-white/40 focus:ring-2 focus:ring-white/50"
@@ -135,7 +142,6 @@ export const Header: React.FC = () => {
               }`}
             >
               <span>Get a Consultation</span>
-              <span className="text-base leading-none">→</span>
             </Link>
           </div>
 
@@ -212,12 +218,11 @@ export const Header: React.FC = () => {
             </nav>
             <div className="pt-2">
               <Link
-                href="#contact"
+                href="/contact"
                 className="inline-flex items-center justify-center gap-2 w-full px-5 py-2.5 text-sm font-semibold text-white bg-[#102B50] hover:bg-[#0B1F3A] rounded-full transition-all shadow-md"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 <span>Get a Consultation</span>
-                <span>→</span>
               </Link>
             </div>
           </div>

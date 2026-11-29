@@ -4,6 +4,7 @@ import Image from "next/image";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import Logo from "@/components/layout/Logo";
+import MissionVisionSection from "@/components/about/MissionVisionSection";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_CONFIG } from "@/data/site";
 import { getBreadcrumbSchema } from "@/lib/schema";
@@ -207,12 +208,6 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Left Column: Editorial Content */}
             <div className="lg:col-span-7 space-y-6 sm:space-y-8">
-              {/* Eyebrow Badge */}
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                CORPORATE PROFILE · PAYZERO
-              </div>
-
               {/* Headline */}
               <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#102B50] leading-[1.08]">
                 Engineering a{" "}
@@ -234,11 +229,11 @@ export default function AboutPage() {
                   size="lg"
                   className="bg-[#102B50] text-white hover:bg-[#0B1F3A] border-none font-bold justify-center shadow-md"
                 >
-                  Explore Our Capabilities →
+                  Explore Our Capabilities
                 </Button>
 
                 <Button
-                  href="#contact"
+                  href="/contact"
                   variant="secondary"
                   size="lg"
                   className="bg-[#FFF0B8] text-[#102B50] border-[#E8D8A5] hover:bg-[#FFE899] font-bold justify-center"
@@ -283,7 +278,7 @@ export default function AboutPage() {
                     <div className="font-mono text-[10px] tracking-widest uppercase text-[#FFC928]">
                       PAYZERO ASSET ARCHITECTURE
                     </div>
-                    <div className="font-heading text-xs font-semibold text-white/95">
+                    <div className="font-primary text-xs font-semibold text-white/95">
                       Integrated Rooftop Solar Installation
                     </div>
                   </div>
@@ -353,7 +348,7 @@ export default function AboutPage() {
                     <div className="font-mono text-4xl sm:text-5xl font-extrabold text-[#102B50] tracking-tight">
                       ₹4 Crore
                     </div>
-                    <div className="font-heading text-sm font-bold text-[#102B50] mt-1">
+                    <div className="font-primary text-sm font-bold text-[#102B50] mt-1">
                       Reported Annual Turnover
                     </div>
                   </div>
@@ -434,13 +429,6 @@ export default function AboutPage() {
                     {cap.description}
                   </p>
                 </div>
-
-                <div className="pt-4 border-t border-[#E8D8A5]/60 flex items-center justify-between text-[11px] font-mono text-[#536171]">
-                  <span>CAPABILITY // {cap.number}</span>
-                  <span className="text-[#102B50] font-bold group-hover:text-[#EAA900] transition-colors">
-                    TURNKEY
-                  </span>
-                </div>
               </div>
             ))}
           </div>
@@ -485,7 +473,7 @@ export default function AboutPage() {
                   {stat.value}
                 </div>
 
-                <div className="font-heading text-base font-bold text-[#102B50]">
+                <div className="font-primary text-base font-bold text-[#102B50]">
                   {stat.label}
                 </div>
 
@@ -557,7 +545,7 @@ export default function AboutPage() {
               size="md"
               className="bg-[#FFFFFF] text-[#102B50] border-[#E8D8A5] hover:bg-[#FFF0B8] font-bold self-start md:self-auto"
             >
-              Explore Our Projects →
+              Explore Our Projects
             </Button>
           </div>
 
@@ -636,68 +624,9 @@ export default function AboutPage() {
       </section>
 
       {/* ========================================================
-          SECTION 6 — Strategic Vision and Mission
+          SECTION 6 — Mission & Vision
           ======================================================== */}
-      <section className="py-16 sm:py-24 lg:py-32 border-b border-[#E8D8A5]/60 relative">
-        <Container size="default">
-          {/* Header */}
-          <div className="max-w-2xl space-y-4 mb-14 sm:mb-16">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-              OUR DIRECTION
-            </div>
-
-            <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
-              Purpose-Driven Leadership in Clean Energy.
-            </h2>
-          </div>
-
-          {/* Two Editorial Panels */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {/* Panel 1: Vision */}
-            <div className="relative overflow-hidden bg-[#FFF0B8] border border-[#E8D8A5] rounded-[24px] p-8 sm:p-12 space-y-6 shadow-xs">
-              <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
-
-              <div className="relative z-10 space-y-4">
-                <div className="inline-flex items-center gap-2 font-mono text-xs tracking-widest text-[#EAA900] uppercase font-bold">
-                  <span className="w-2 h-2 rounded-full bg-[#FFC928]" />
-                  OUR VISION
-                </div>
-
-                <blockquote className="font-heading text-xl sm:text-2xl font-bold text-[#102B50] leading-snug">
-                  &ldquo;To become one of the most valuable solar companies worldwide, consistently
-                  delivering benchmark sustainable energy solutions that power global progress
-                  responsibly.&rdquo;
-                </blockquote>
-
-                <div className="pt-4 border-t border-[#E8D8A5] font-mono text-[11px] text-[#536171]">
-                  STRATEGIC VISION · PAY ZERO ENERGY EXPERT PRIVATE LIMITED
-                </div>
-              </div>
-            </div>
-
-            {/* Panel 2: Mission */}
-            <div className="relative overflow-hidden bg-[#FFFFFF] border border-[#E8D8A5] rounded-[24px] p-8 sm:p-12 space-y-6 shadow-sm">
-              <div className="relative z-10 space-y-4">
-                <div className="inline-flex items-center gap-2 font-mono text-xs tracking-widest text-[#EAA900] uppercase font-bold">
-                  <span className="w-2 h-2 rounded-full bg-[#FFC928]" />
-                  OUR MISSION
-                </div>
-
-                <blockquote className="font-heading text-xl sm:text-2xl font-bold text-[#102B50] leading-snug">
-                  &ldquo;To deliver highly reliable, high-yield solar solutions through the
-                  continuous adoption of world-class technology, operational innovation, and
-                  client-centric engineering practices.&rdquo;
-                </blockquote>
-
-                <div className="pt-4 border-t border-[#E8D8A5] font-mono text-[11px] text-[#536171]">
-                  OPERATIONAL MISSION · PAY ZERO ENERGY EXPERT PRIVATE LIMITED
-                </div>
-              </div>
-            </div>
-          </div>
-        </Container>
-      </section>
+      <MissionVisionSection />
 
       {/* ========================================================
           SECTION 7 — Why Payzero
@@ -728,12 +657,6 @@ export default function AboutPage() {
                 key={principle.number}
                 className="space-y-3.5 p-6 rounded-[18px] bg-[#FFFFFF] border border-[#E8D8A5] shadow-2xs hover:shadow-xs transition-shadow"
               >
-                <div className="flex items-center gap-2 font-mono text-xs font-bold text-[#EAA900]">
-                  <span>{principle.number}</span>
-                  <span className="text-[#536171]/40">—</span>
-                  <span className="text-[#102B50]">PRINCIPLE</span>
-                </div>
-
                 <h3 className="font-heading text-lg font-bold text-[#102B50]">
                   {principle.title}
                 </h3>
@@ -758,11 +681,6 @@ export default function AboutPage() {
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
               {/* Left Column: Context & Direct Action */}
               <div className="lg:col-span-6 space-y-6">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF8E7] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                  CONNECT WITH PAYZERO
-                </div>
-
                 <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
                   Let&apos;s Discuss Your Solar Requirements.
                 </h2>
@@ -840,7 +758,7 @@ export default function AboutPage() {
                         <svg className="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                           <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
                         </svg>
-                        <span>View on Google Maps →</span>
+                        <span>View on Google Maps</span>
                       </div>
                     </a>
                   </div>
@@ -899,12 +817,12 @@ export default function AboutPage() {
 
             <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button
-                href="tel:+916002370023"
+                href="/contact"
                 variant="primary"
                 size="lg"
                 className="w-full sm:w-auto bg-[#102B50] text-white hover:bg-[#0B1F3A] border-none px-8 py-4 text-base font-bold justify-center shadow-md"
               >
-                Get a Solar Consultation →
+                Get a Solar Consultation
               </Button>
 
               <Button

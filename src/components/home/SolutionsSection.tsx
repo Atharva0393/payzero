@@ -26,7 +26,7 @@ const SOLUTIONS_DATA: SolutionItem[] = [
     title: "Residential Solar Systems",
     description:
       "Architecturally integrated rooftop solar power systems designed for private residences, housing societies, and modern estates with net metering.",
-    href: "/#contact",
+    href: "/contact",
     imageLabel: "PAYZERO // RESIDENTIAL SOLAR ASSET",
     imageSublabel: "Modern private residential estate with integrated rooftop solar architecture",
     imageAspect: "4/3",
@@ -40,7 +40,7 @@ const SOLUTIONS_DATA: SolutionItem[] = [
     title: "Commercial & Industrial Solutions",
     description:
       "High-capacity rooftop and ground-mount solar infrastructure engineered for corporate offices, manufacturing plants, and high-consumption industrial facilities.",
-    href: "/#contact",
+    href: "/contact",
     imageLabel: "PAYZERO // COMMERCIAL SOLAR INFRASTRUCTURE",
     imageSublabel: "High-capacity commercial rooftop solar array installation",
     imageAspect: "4/3",
@@ -54,11 +54,11 @@ const SOLUTIONS_DATA: SolutionItem[] = [
     title: "Storage & Ground Mount Systems",
     description:
       "Comprehensive energy infrastructure covering utility-scale ground mounts, battery energy storage systems (BESS), load-balancing telemetry, and microgrids.",
-    href: "/#contact",
+    href: "/contact",
     imageLabel: "PAYZERO // GROUND MOUNT & BESS SYSTEM",
     imageSublabel: "Utility-scale ground mounted solar array and battery storage infrastructure",
     imageAspect: "4/3",
-    imageSrc: "/services/ground-mounted-solar.webp",
+    imageSrc: "/services/storage-ground-mount.webp",
     imageAlt: "Utility ground-mounted solar power plant and industrial battery energy storage system (BESS)",
   },
 ];

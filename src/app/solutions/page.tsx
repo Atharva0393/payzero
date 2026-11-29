@@ -90,10 +90,7 @@ export default function SolutionsPage() {
 
             <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-[#E8D8A5]">
               <div className="space-y-2">
-                <div className="font-mono text-xs text-[#EAA900] tracking-wider uppercase font-bold">
-                  01 // SOLAR MODULES
-                </div>
-                <div className="font-heading text-lg font-bold text-[#102B50]">
+                <div className="font-primary text-lg font-bold text-[#102B50]">
                   Tier-1 Bifacial N-Type Glass
                 </div>
                 <p className="text-xs text-[#536171]">
@@ -102,10 +99,7 @@ export default function SolutionsPage() {
               </div>
 
               <div className="space-y-2">
-                <div className="font-mono text-xs text-[#EAA900] tracking-wider uppercase font-bold">
-                  02 // STORAGE & INVERTERS
-                </div>
-                <div className="font-heading text-lg font-bold text-[#102B50]">
+                <div className="font-primary text-lg font-bold text-[#102B50]">
                   Liquid-Cooled BESS & Inverters
                 </div>
                 <p className="text-xs text-[#536171]">
@@ -114,10 +108,7 @@ export default function SolutionsPage() {
               </div>
 
               <div className="space-y-2">
-                <div className="font-mono text-xs text-[#EAA900] tracking-wider uppercase font-bold">
-                  03 // MONITORING
-                </div>
-                <div className="font-heading text-lg font-bold text-[#102B50]">
+                <div className="font-primary text-lg font-bold text-[#102B50]">
                   24/7 Utility Telemetry
                 </div>
                 <p className="text-xs text-[#536171]">
@@ -128,12 +119,12 @@ export default function SolutionsPage() {
 
             <div className="relative z-10 pt-4 flex items-center justify-between">
               <Button
-                href="/#contact"
+                href="/contact"
                 variant="primary"
                 size="lg"
                 className="bg-[#102B50] text-white hover:bg-[#0B1F3A] border-none font-bold shadow-md"
               >
-                Discuss Solutions for Your Property →
+                Discuss Solutions for Your Property
               </Button>
             </div>
           </div>

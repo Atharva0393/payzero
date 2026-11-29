@@ -62,7 +62,7 @@ export const Footer: React.FC = () => {
               size="lg"
               imageClassName="h-12 sm:h-14 w-auto"
             />
-            <div className="font-heading text-sm font-semibold text-[#FFC928]">
+            <div className="font-primary text-sm font-semibold text-[#FFC928]">
               Pay Zero Energy Expert Private Limited
             </div>
             <p className="text-xs sm:text-sm text-[#FFF8E7]/80 leading-relaxed max-w-xs font-normal">
@@ -93,7 +93,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 2: Company Navigation */}
           <div className="space-y-4">
-            <h4 className="text-xs font-mono tracking-widest text-[#FFC928] uppercase font-semibold">
+            <h4 className="font-heading text-xs tracking-widest text-[#FFC928] uppercase font-bold">
               Company
             </h4>
             <ul className="space-y-2.5 text-sm text-[#FFF8E7]/80 font-normal">
@@ -122,7 +122,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 3: Contact Details */}
           <div className="space-y-4">
-            <h4 className="text-xs font-mono tracking-widest text-[#FFC928] uppercase font-semibold">
+            <h4 className="font-heading text-xs tracking-widest text-[#FFC928] uppercase font-bold">
               Contact
             </h4>
             <div className="space-y-3 text-sm text-[#FFF8E7]/80 font-normal">
@@ -161,10 +161,10 @@ export const Footer: React.FC = () => {
 
           {/* Column 4: Physical Office & Google Maps */}
           <div className="space-y-4">
-            <h4 className="text-xs font-mono tracking-widest text-[#FFC928] uppercase font-semibold">
+            <h4 className="font-heading text-xs tracking-widest text-[#FFC928] uppercase font-bold">
               Office
             </h4>
-            <div className="font-heading text-xs font-bold text-[#FFC928] uppercase tracking-wide">
+            <div className="font-primary text-xs font-bold text-[#FFC928] uppercase tracking-wide">
               {SITE_CONFIG.companyName}
             </div>
             <a
@@ -181,7 +181,7 @@ export const Footer: React.FC = () => {
                 <svg className="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
                 </svg>
-                <span>View on Google Maps →</span>
+                <span>View on Google Maps</span>
               </div>
             </a>
           </div>

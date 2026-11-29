@@ -6,7 +6,7 @@ const CTA_CONFIG = {
   headline: "Have a Property in Mind? Let's Discuss Your Solar Requirements.",
   supportingCopy:
     "Tell us about your property, energy requirements, and goals. We'll start by understanding the project before recommending an optimal solar solution.",
-  primaryCtaLabel: "Get a Consultation →",
+  primaryCtaLabel: "Get a Consultation",
   contactPerson: "Vivek Rathod",
   phone: "9561087785",
   email: "pay0energy@gmail.com",
@@ -22,12 +22,6 @@ export const FinalCTASection: React.FC = () => {
       <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
 
       <div className="relative z-10 max-w-4xl mx-auto text-center space-y-8 px-6 sm:px-10">
-        {/* Eyebrow badge */}
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF8E7] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-          {CTA_CONFIG.eyebrow}
-        </div>
-
         {/* Large Editorial Headline */}
         <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12] max-w-3xl mx-auto">
           {CTA_CONFIG.headline}
@@ -41,7 +35,7 @@ export const FinalCTASection: React.FC = () => {
         {/* Action Button */}
         <div className="pt-2 flex items-center justify-center">
           <Button
-            href={`tel:${CTA_CONFIG.phone}`}
+            href="/contact"
             variant="primary"
             size="lg"
             className="w-full sm:w-auto bg-[#102B50] text-white hover:bg-[#0B1F3A] hover:text-white border-none px-8 py-4 text-base font-bold justify-center shadow-md"

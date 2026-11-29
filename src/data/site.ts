@@ -97,7 +97,7 @@ export const SITE_CONFIG: SiteConfig = {
   ],
   cta: {
     primary: "Get a Consultation",
-    primaryHref: "/#contact",
+    primaryHref: "/contact",
   },
   socialLinks: [
     {

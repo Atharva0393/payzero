@@ -58,11 +58,6 @@ export const ApproachSection: React.FC = () => {
                   : ""
               }`}
             >
-              <div className="flex items-center gap-2 font-mono text-xs font-semibold text-[var(--text-muted)] tracking-widest">
-                <span className="text-[var(--text-primary)]">{item.number}</span>
-                <span>—</span>
-                <span>{item.label}</span>
-              </div>
               <h3 className="font-heading text-xl font-bold text-[var(--text-primary)] tracking-tight">
                 {item.title}
               </h3>

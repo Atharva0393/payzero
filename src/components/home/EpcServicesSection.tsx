@@ -1,7 +1,6 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import Badge from "@/components/ui/Badge";
 
 interface VisualService {
   id: string;
@@ -19,7 +18,7 @@ const VISUAL_SERVICES: VisualService[] = [
     number: "01",
     title: "Ground Mounted Solar",
     description: "Large-scale solar plants for maximum energy generation.",
-    image: "/services/ground-mounted-solar.webp",
+    image: "/services/storage-ground-mount.webp",
     alt: "Ground-mounted solar power plant installation for agricultural and commercial land in Maharashtra",
     badge: "UTILITY & MEGAWATT",
   },
@@ -35,7 +34,7 @@ const VISUAL_SERVICES: VisualService[] = [
   {
     id: "commercial-solutions",
     number: "03",
-    title: "Commercial Solar Solutions",
+    title: "Commercial/Industrial Solar Solutions",
     description: "Efficient solar setups for offices and businesses.",
     image: "/services/commercial-solar-solutions.webp",
     alt: "Commercial and industrial rooftop solar installation for business facility in Maharashtra",
@@ -71,7 +70,6 @@ export const EpcServicesSection: React.FC = () => {
     <section id="services" className="py-20 sm:py-28 lg:py-32 border-b border-[var(--border-light)] relative">
       {/* 1. What We Do — EPC Company Introduction */}
       <div className="max-w-4xl space-y-4 mb-16 sm:mb-20">
-        <Badge variant="outline">WHAT WE DO</Badge>
         <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
           What We Do
         </h2>
@@ -99,11 +97,10 @@ export const EpcServicesSection: React.FC = () => {
         </div>
 
         <Link
-          href="#contact"
+          href="/contact"
           className="inline-flex items-center gap-2 self-start md:self-auto px-5 py-2.5 rounded-full bg-[#102B50] hover:bg-[#0B1F3A] text-white text-xs sm:text-sm font-semibold transition-all duration-200 shadow-xs hover:shadow-md group"
         >
           <span>Request Site Survey</span>
-          <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
         </Link>
       </div>
 
@@ -145,12 +142,9 @@ export const EpcServicesSection: React.FC = () => {
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-[#E8D8A5] flex items-center justify-between text-xs font-mono">
-                <span className="text-[#536171] font-semibold uppercase tracking-wider text-[11px]">
-                  TURNKEY EPC
-                </span>
+              <div className="pt-4 border-t border-[#E8D8A5] flex items-center justify-end text-xs font-mono">
                 <span className="font-bold text-[#102B50] group-hover:text-[#EAA900] group-hover:translate-x-0.5 transition-all inline-flex items-center gap-1">
-                  Learn more <span>→</span>
+                  Learn more
                 </span>
               </div>
             </div>
@@ -180,13 +174,6 @@ export const EpcServicesSection: React.FC = () => {
               key={cat.number}
               className="p-5 rounded-2xl bg-[#FFF0B8]/60 border border-[#E8D8A5] hover:border-[#FFC928] transition-colors space-y-3"
             >
-              <div className="flex items-center gap-3">
-                {/* Solar Gold Accent Bullet */}
-                <span className="w-3 h-3 rounded-full bg-gradient-to-tr from-[#EAA900] to-[#FFC928] ring-4 ring-[#FFC928]/25 shrink-0" />
-                <span className="font-mono text-xs font-bold text-[#EAA900]">
-                  CAT // {cat.number}
-                </span>
-              </div>
               <h4 className="font-heading text-base sm:text-lg font-bold text-[#102B50] leading-snug">
                 {cat.name}
               </h4>
@@ -207,7 +194,6 @@ export const EpcServicesSection: React.FC = () => {
             className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[#102B50] hover:text-[#EAA900] transition-colors group"
           >
             <span>Explore Detailed Solar Solutions</span>
-            <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
           </Link>
         </div>
       </div>

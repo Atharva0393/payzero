@@ -82,7 +82,7 @@ export const SolarSavingsCalculator: React.FC = () => {
   return (
     <section
       id="solar-calculator"
-      className="relative bg-[#FFF0B8] text-[#102B50] py-16 sm:py-24 border border-[#E8D8A5] overflow-hidden rounded-[var(--radius-lg)] my-12 sm:my-16 shadow-xs"
+      className="scroll-mt-24 relative bg-[#FFF0B8] text-[#102B50] py-16 sm:py-24 border border-[#E8D8A5] overflow-hidden rounded-[var(--radius-lg)] my-12 sm:my-16 shadow-xs"
     >
       {/* Background technical architectural grid */}
       <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
@@ -143,9 +143,6 @@ export const SolarSavingsCalculator: React.FC = () => {
                   </p>
                   <div className="pt-1 inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[#102B50] group-hover:text-[#EAA900] transition-colors">
                     <span>Talk to our expert</span>
-                    <span className="transition-transform duration-200 group-hover:translate-x-1">
-                      →
-                    </span>
                     <span className="text-[#536171]/40 ml-1">•</span>
                     <span className="text-[#536171] font-mono font-normal ml-1">
                       +91 60023 70023
@@ -275,7 +272,6 @@ export const SolarSavingsCalculator: React.FC = () => {
                   className="w-full py-4 px-6 rounded-[14px] bg-[#102B50] text-white hover:bg-[#0B1F3A] font-bold text-base transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#FFC928]"
                 >
                   <span>Calculate My Solar Savings</span>
-                  <span>→</span>
                 </button>
               </div>
             </form>
@@ -367,7 +363,6 @@ export const SolarSavingsCalculator: React.FC = () => {
                     className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[#102B50] hover:text-[#EAA900] transition-colors"
                   >
                     <span>Talk to a Solar Expert</span>
-                    <span>→</span>
                   </Link>
                 </div>
               </div>
