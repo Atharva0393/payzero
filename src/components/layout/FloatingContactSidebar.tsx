@@ -13,11 +13,11 @@ import {
 } from "lucide-react";
 import { SITE_CONFIG } from "@/data/site";
 
-// Verified brochure PDF and dedicated WhatsApp number are not yet present in public/ or SITE_CONFIG.
+// Verified brochure PDF is not yet present in public/.
 const BROCHURE_URL: string | null = null;
-const WHATSAPP_NUMBER: string | null = null;
+const WHATSAPP_NUMBER = "916002370023";
 const WHATSAPP_PREFILL = encodeURIComponent(
-  "Hello Payzero, I would like to know more about your solar solutions."
+  "Hello Payzero, I would like to know more about your solar solutions. Please assist me."
 );
 
 export const FloatingContactSidebar: React.FC = () => {
@@ -124,31 +124,17 @@ export const FloatingContactSidebar: React.FC = () => {
         </a>
 
         {/* 3. WhatsApp */}
-        {WHATSAPP_NUMBER ? (
-          <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_PREFILL}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Chat on WhatsApp"
-            tabIndex={isVisible ? 0 : -1}
-            className={`${buttonBase} ${interactiveHover}`}
-          >
-            <MessageCircle className="w-4 h-4 sm:w-[19px] sm:h-[19px] transition-transform duration-200 group-hover:scale-110" strokeWidth={1.75} aria-hidden="true" />
-            <span className={tooltipClass}>WhatsApp</span>
-          </a>
-        ) : (
-          <button
-            type="button"
-            disabled
-            aria-disabled="true"
-            aria-label="WhatsApp (Number pending verification)"
-            tabIndex={-1}
-            className={`${buttonBase} opacity-45 cursor-not-allowed`}
-          >
-            <MessageCircle className="w-4 h-4 sm:w-[19px] sm:h-[19px]" strokeWidth={1.75} aria-hidden="true" />
-            <span className={tooltipClass}>WhatsApp (Pending Verification)</span>
-          </button>
-        )}
+        <a
+          href={`https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_PREFILL}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat with Payzero on WhatsApp (+91 60023 70023)"
+          tabIndex={isVisible ? 0 : -1}
+          className={`${buttonBase} ${interactiveHover}`}
+        >
+          <MessageCircle className="w-4 h-4 sm:w-[19px] sm:h-[19px] transition-transform duration-200 group-hover:scale-110" strokeWidth={1.75} aria-hidden="true" />
+          <span className={tooltipClass}>WhatsApp</span>
+        </a>
 
         {/* 4. Location / Find Us */}
         <a
