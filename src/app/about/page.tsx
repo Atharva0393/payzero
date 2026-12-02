@@ -300,11 +300,6 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* Left Column: Narrative Copy */}
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                WHO WE ARE
-              </div>
-
               <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
                 End-to-End Solar Expertise. Built for Long-Term Performance.
               </h2>
@@ -385,11 +380,6 @@ export default function AboutPage() {
         <Container size="default">
           {/* Section Header */}
           <div className="max-w-3xl space-y-4 mb-16 sm:mb-20">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-              OUR CAPABILITIES
-            </div>
-
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
               One Partner. Every Stage of Solar.
             </h2>
@@ -442,11 +432,6 @@ export default function AboutPage() {
         <Container size="default">
           {/* Header */}
           <div className="max-w-3xl space-y-4 mb-14 sm:mb-16">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-              OUR EXPERIENCE
-            </div>
-
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
               A Growing Footprint Across Maharashtra.
             </h2>
@@ -524,11 +509,6 @@ export default function AboutPage() {
           {/* Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 sm:mb-16">
             <div className="max-w-2xl space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                SOLAR IN PRACTICE
-              </div>
-
               <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
                 Designed Around Real Energy Needs.
               </h2>
@@ -635,11 +615,6 @@ export default function AboutPage() {
         <Container size="default">
           {/* Header */}
           <div className="max-w-3xl space-y-4 mb-16 sm:mb-20">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-              WHY PAYZERO
-            </div>
-
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
               Operating Principles Engineered for Reliability.
             </h2>

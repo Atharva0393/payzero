@@ -67,12 +67,6 @@ export const FinancialValueSection: React.FC = () => {
       <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center px-6 sm:px-10 lg:px-12">
         {/* Left Column: Editorial Headline, Explanation & Actions */}
         <div className="lg:col-span-6 space-y-8">
-          {/* Eyebrow */}
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF8E7] border border-[#E8D8A5] text-[11px] font-mono tracking-widest text-[#102B50] uppercase font-semibold">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]"></span>
-            THE ECONOMICS OF SOLAR
-          </div>
-
           {/* Headline */}
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
             Energy Is a Long-Term Cost. Design It Accordingly.

@@ -84,10 +84,6 @@ export const EpcServicesSection: React.FC = () => {
       {/* 2. Main Services Header */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-14">
         <div className="space-y-3 max-w-2xl">
-          <div className="flex items-center gap-2 font-mono text-xs font-semibold text-[#EAA900] tracking-widest uppercase">
-            <span className="w-2 h-2 rounded-full bg-[#FFC928]" />
-            OUR SERVICES
-          </div>
           <h3 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#102B50] tracking-tight">
             Turnkey Solar EPC Solutions
           </h3>
@@ -155,10 +151,6 @@ export const EpcServicesSection: React.FC = () => {
       {/* 4. Complete Four Service Categories (Text List / Grid) */}
       <div className="mt-16 sm:mt-20 p-8 sm:p-10 lg:p-12 rounded-[24px] bg-[#FFF8E7] border border-[#E8D8A5] shadow-xs relative overflow-hidden">
         <div className="relative z-10 max-w-3xl space-y-3 mb-8">
-          <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold text-[#EAA900] tracking-widest uppercase">
-            <span className="w-2 h-2 rounded-full bg-[#FFC928]" />
-            COMPLETE EPC CAPABILITIES
-          </div>
           <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[#102B50] tracking-tight">
             Our Four Core Solar Service Categories
           </h3>

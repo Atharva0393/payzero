@@ -54,10 +54,6 @@ export default function SolutionsPage() {
       <section className="py-16 sm:py-20 border-b border-[#E8D8A5]/40">
         <Container size="default">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]"></span>
-              PAYZERO INFRASTRUCTURE SOLUTIONS
-            </div>
             <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#102B50] leading-[1.08]">
               Purpose-Built Clean Energy Architecture.
             </h1>

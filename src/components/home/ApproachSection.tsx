@@ -1,5 +1,4 @@
 import React from "react";
-import Badge from "@/components/ui/Badge";
 
 const PRINCIPLES = [
   {
@@ -30,16 +29,15 @@ export const ApproachSection: React.FC = () => {
     <section className="py-16 sm:py-24 lg:py-32 border-b border-[var(--border-light)] relative">
       {/* Top Editorial Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
-        {/* Left: Eyebrow + Large Headline */}
-        <div className="lg:col-span-7 space-y-4">
-          <Badge variant="neutral">THE PAYZERO APPROACH</Badge>
+        {/* Left: Large Headline */}
+        <div className="lg:col-span-7">
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight leading-[1.12]">
             Solar Energy Designed as Long-Term Infrastructure.
           </h2>
         </div>
 
         {/* Right: Concise Positioning Paragraph */}
-        <div className="lg:col-span-5 lg:pt-10">
+        <div className="lg:col-span-5 lg:pt-1">
           <p className="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed font-normal">
             Every property requires a tailored energy strategy. We evaluate physical architecture, energy demand patterns, and operational goals to deliver purpose-built solar systems engineered for durability.
           </p>

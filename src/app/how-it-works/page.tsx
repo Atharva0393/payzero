@@ -53,10 +53,6 @@ export default function HowItWorksPage() {
       <section className="py-16 sm:py-20 border-b border-[#E8D8A5]/40">
         <Container size="default">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF0B8] border border-[#E8D8A5] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]"></span>
-              THE PAYZERO METHODOLOGY
-            </div>
             <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#102B50] leading-[1.08]">
               A Rigorous, 6-Step Turnkey Solar EPC Process.
             </h1>
@@ -79,10 +75,6 @@ export default function HowItWorksPage() {
             <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
 
             <div className="relative z-10 space-y-4">
-              <span className="text-xs font-mono text-[#EAA900] tracking-widest uppercase font-bold flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                ENGINEERING TRANSPARENCY
-              </span>
               <h2 className="font-heading text-3xl font-bold text-[#102B50]">
                 Zero Guesswork. Full Structural & Financial Clarity.
               </h2>

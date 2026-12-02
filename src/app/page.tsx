@@ -1,7 +1,6 @@
 import React from "react";
 import Link from "next/link";
 import Container from "@/components/ui/Container";
-import Badge from "@/components/ui/Badge";
 import HeroSection from "@/components/home/HeroSection";
 import ApproachSection from "@/components/home/ApproachSection";
 import FoundationalPreview from "@/components/home/FoundationalPreview";
@@ -34,8 +33,7 @@ export default function HomePage() {
 
         {/* 6. Navigation Hub to Dedicated Subpages */}
         <section className="py-16 sm:py-24 border-t border-[var(--border-light)]">
-          <div className="max-w-3xl space-y-4 mb-12">
-            <Badge variant="outline">EXPLORE PAYZERO</Badge>
+          <div className="max-w-3xl mx-auto text-center space-y-4 mb-12">
             <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-[var(--text-primary)] tracking-tight">
               Dedicated System Hubs.
             </h2>
@@ -51,15 +49,6 @@ export default function HomePage() {
             >
               <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
               <div className="relative z-10 space-y-3">
-                <div className="flex items-center justify-between font-mono text-xs text-[#EAA900] uppercase tracking-wider font-bold">
-                  <span className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                    01 // SYSTEMS
-                  </span>
-                  <span className="border border-[#E8D8A5] px-2 py-0.5 rounded-[var(--radius-sm)] bg-[#FFF8E7] text-[#102B50] text-[10px]">
-                    SOLAR
-                  </span>
-                </div>
                 <h3 className="font-heading text-2xl font-bold text-[#102B50] group-hover:text-[#EAA900] transition-colors">
                   Clean Energy Solutions
                 </h3>
@@ -78,15 +67,6 @@ export default function HomePage() {
             >
               <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
               <div className="relative z-10 space-y-3">
-                <div className="flex items-center justify-between font-mono text-xs text-[#EAA900] uppercase tracking-wider font-bold">
-                  <span className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                    02 // METHODOLOGY
-                  </span>
-                  <span className="border border-[#E8D8A5] px-2 py-0.5 rounded-[var(--radius-sm)] bg-[#FFF8E7] text-[#102B50] text-[10px]">
-                    PROCESS
-                  </span>
-                </div>
                 <h3 className="font-heading text-2xl font-bold text-[#102B50] group-hover:text-[#EAA900] transition-colors">
                   How It Works
                 </h3>
@@ -105,15 +85,6 @@ export default function HomePage() {
             >
               <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
               <div className="relative z-10 space-y-3">
-                <div className="flex items-center justify-between font-mono text-xs text-[#EAA900] uppercase tracking-wider font-bold">
-                  <span className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                    03 // PORTFOLIO
-                  </span>
-                  <span className="border border-[#E8D8A5] px-2 py-0.5 rounded-[var(--radius-sm)] bg-[#FFF8E7] text-[#102B50] text-[10px]">
-                    ASSETS
-                  </span>
-                </div>
                 <h3 className="font-heading text-2xl font-bold text-[#102B50] group-hover:text-[#EAA900] transition-colors">
                   Featured Projects
                 </h3>

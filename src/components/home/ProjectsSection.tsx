@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import Badge from "@/components/ui/Badge";
 import ImagePlaceholder from "@/components/ui/ImagePlaceholder";
 
 interface ProjectItem {
@@ -64,16 +63,15 @@ export const ProjectsSection: React.FC = () => {
     <section id="projects" className="py-16 sm:py-24 lg:py-32 border-b border-[var(--border-light)] relative">
       {/* Section Header */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
-        {/* Left: Eyebrow + Headline */}
-        <div className="lg:col-span-7 space-y-4">
-          <Badge variant="neutral">SELECTED PROJECTS</Badge>
+        {/* Left: Headline */}
+        <div className="lg:col-span-7">
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight leading-[1.12]">
             Built for the Properties That Matter.
           </h2>
         </div>
 
         {/* Right: Supporting Description */}
-        <div className="lg:col-span-5 lg:pt-10">
+        <div className="lg:col-span-5 lg:pt-1">
           <p className="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed font-normal">
             Every Payzero project is designed around the specific property, architectural characteristics, and long-term energy requirements.
           </p>

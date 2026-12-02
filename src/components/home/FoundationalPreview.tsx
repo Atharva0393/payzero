@@ -1,5 +1,4 @@
 import React from "react";
-import Badge from "@/components/ui/Badge";
 
 export interface PillarData {
   id: number;
@@ -48,8 +47,7 @@ export const FoundationalPreview: React.FC = () => {
   return (
     <div className="py-20 md:py-28 space-y-16">
       {/* Section Header */}
-      <div className="max-w-3xl space-y-4">
-        <Badge variant="outline">SYSTEM ARCHITECTURE FOUNDATION</Badge>
+      <div className="max-w-3xl mx-auto text-center space-y-4">
         <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-[var(--text-primary)] tracking-tight">
           Engineered for Durability. Structured for Capital Efficiency.
         </h2>

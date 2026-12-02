@@ -46,10 +46,6 @@ export default function PrivacyPage() {
       <section className="py-16 sm:py-20 border-b border-[var(--border-light)]">
         <Container size="default">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[var(--bg-surface)] border border-[var(--border-light)] text-[#102B50] text-[11px] font-mono tracking-widest uppercase font-semibold shadow-2xs">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-              LEGAL & COMPLIANCE
-            </div>
             <h1 className="font-heading text-4xl sm:text-5xl font-extrabold tracking-tight text-[#102B50]">
               Privacy Standard
             </h1>

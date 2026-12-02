@@ -95,11 +95,6 @@ export const SolarSavingsCalculator: React.FC = () => {
           {/* Left Column: Introduction & Solar Expert Card */}
           <div className="lg:col-span-5 space-y-6 sm:space-y-8">
             <div className="space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[var(--radius-sm)] bg-[#FFF8E7] border border-[#E8D8A5] text-[11px] font-mono tracking-widest text-[#102B50] uppercase font-semibold">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928] animate-pulse" />
-                SOLAR SAVINGS CALCULATOR
-              </div>
-
               <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
                 Calculate your savings
               </h2>
@@ -442,10 +437,6 @@ export const SolarSavingsCalculator: React.FC = () => {
             {/* Environmental Impact Metrics (Section Three) */}
             <div className="bg-[#FFFFFF] border border-[#E8D8A5] rounded-[24px] p-7 sm:p-9 space-y-6 shadow-sm">
               <div className="space-y-1">
-                <span className="font-mono text-[10px] tracking-widest text-[#EAA900] uppercase font-bold flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#FFC928]" />
-                  ENVIRONMENTAL BENEFIT
-                </span>
                 <h4 className="font-heading text-xl sm:text-2xl font-bold text-[#102B50]">
                   Your Solar Saves More Than Money
                 </h4>
