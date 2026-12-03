@@ -41,7 +41,7 @@ export default function PrivacyPage() {
   ]);
 
   return (
-    <main className="min-h-screen pt-28 pb-20 bg-[var(--bg-primary)] text-[var(--text-primary)]">
+    <main className="min-h-screen pt-28 pb-20 bg-transparent text-[var(--text-primary)]">
       <JsonLd data={breadcrumbSchema} />
       <section className="py-16 sm:py-20 border-b border-[var(--border-light)]">
         <Container size="default">

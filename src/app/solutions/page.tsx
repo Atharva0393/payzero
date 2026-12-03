@@ -4,6 +4,7 @@ import Container from "@/components/ui/Container";
 import SolutionsSection from "@/components/home/SolutionsSection";
 import Button from "@/components/ui/Button";
 import JsonLd from "@/components/seo/JsonLd";
+import { HeroEntrance } from "@/components/motion/MotionPrimitives";
 import { SITE_CONFIG } from "@/data/site";
 import { getSolutionsServicesSchema, getBreadcrumbSchema } from "@/lib/schema";
 
@@ -47,20 +48,20 @@ export default function SolutionsPage() {
   ]);
 
   return (
-    <main className="min-h-screen pt-28 pb-20 bg-[#FFF8E7] text-[#102B50]">
+    <main className="min-h-screen pt-28 pb-20 bg-transparent text-[#102B50]">
       <JsonLd data={servicesSchema} />
       <JsonLd data={breadcrumbSchema} />
       {/* Header Banner */}
       <section className="py-16 sm:py-20 border-b border-[#E8D8A5]/40">
         <Container size="default">
-          <div className="max-w-3xl space-y-4">
+          <HeroEntrance className="max-w-3xl space-y-4">
             <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#102B50] leading-[1.08]">
               Purpose-Built Clean Energy Architecture.
             </h1>
             <p className="text-lg sm:text-xl text-[#536171] leading-relaxed font-normal">
               From commercial rooftops to utility-scale ground mounts and battery storage, we design clean energy systems around your property&apos;s exact load profile across Maharashtra.
             </p>
-          </div>
+          </HeroEntrance>
         </Container>
       </section>
 

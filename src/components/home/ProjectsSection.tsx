@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import ImagePlaceholder from "@/components/ui/ImagePlaceholder";
+import { Reveal } from "@/components/motion/MotionPrimitives";
 
 interface ProjectItem {
   id: string;
@@ -62,7 +63,7 @@ export const ProjectsSection: React.FC = () => {
   return (
     <section id="projects" className="py-16 sm:py-24 lg:py-32 border-b border-[var(--border-light)] relative">
       {/* Section Header */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
+      <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
         {/* Left: Headline */}
         <div className="lg:col-span-7">
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight leading-[1.12]">
@@ -76,7 +77,7 @@ export const ProjectsSection: React.FC = () => {
             Every Payzero project is designed around the specific property, architectural characteristics, and long-term energy requirements.
           </p>
         </div>
-      </div>
+      </Reveal>
 
       {/* Featured Project (Project 01) */}
       {featuredProject && (

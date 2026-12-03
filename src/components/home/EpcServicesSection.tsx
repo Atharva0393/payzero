@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { Reveal, StaggerGrid, StaggerItem, ClipReveal, SpotlightCard } from "@/components/motion/MotionPrimitives";
 
 interface VisualService {
   id: string;
@@ -69,7 +70,7 @@ export const EpcServicesSection: React.FC = () => {
   return (
     <section id="services" className="py-20 sm:py-28 lg:py-32 border-b border-[var(--border-light)] relative">
       {/* 1. What We Do — EPC Company Introduction */}
-      <div className="max-w-4xl space-y-4 mb-16 sm:mb-20">
+      <Reveal className="max-w-4xl space-y-4 mb-16 sm:mb-20">
         <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
           What We Do
         </h2>
@@ -79,10 +80,10 @@ export const EpcServicesSection: React.FC = () => {
         <p className="text-base sm:text-lg text-[#536171] leading-relaxed max-w-3xl">
           Headquartered in Chhatrapati Sambhajinagar, Maharashtra, we deliver end-to-end solar energy systems engineered for maximum generation, uncompromising safety, and rapid financial return. From preliminary site analysis to government subsidy disbursement, we handle every phase under one roof.
         </p>
-      </div>
+      </Reveal>
 
       {/* 2. Main Services Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-14">
+      <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-14">
         <div className="space-y-3 max-w-2xl">
           <h3 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#102B50] tracking-tight">
             Turnkey Solar EPC Solutions
@@ -98,34 +99,35 @@ export const EpcServicesSection: React.FC = () => {
         >
           <span>Request Site Survey</span>
         </Link>
-      </div>
+      </Reveal>
 
       {/* 3. Three Visual Service Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+      <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
         {VISUAL_SERVICES.map((service) => (
-          <div
-            key={service.id}
-            className="group relative rounded-[24px] bg-[#FFF0B8] border border-[#E8D8A5] hover:border-[#FFC928] overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between"
-          >
-            {/* Landscape Photographic Container */}
-            <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#E8D8A5]/40">
-              <Image
-                src={service.image}
-                alt={service.alt}
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 400px"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 pointer-events-none" />
-              <div className="absolute top-4 left-4 z-10">
-                <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-wider uppercase bg-[#102B50]/85 text-[#FFF8E7] backdrop-blur-xs border border-white/20">
-                  {service.badge}
-                </span>
-              </div>
-              <div className="absolute bottom-3 right-4 z-10 font-mono text-xs font-bold text-white/90 drop-shadow-sm">
-                SPEC // {service.number}
-              </div>
-            </div>
+          <StaggerItem key={service.id} className="flex">
+            <SpotlightCard
+              spotlightColor="rgba(255, 201, 40, 0.22)"
+              className="group relative rounded-[24px] bg-[#FFF0B8] border border-[#E8D8A5] hover:border-[#FFC928] overflow-hidden shadow-xs hover:shadow-lg transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between w-full"
+            >
+              {/* Landscape Photographic Container */}
+              <ClipReveal className="relative aspect-[16/10] w-full overflow-hidden bg-[#E8D8A5]/40">
+                <Image
+                  src={service.image}
+                  alt={service.alt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 400px"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 pointer-events-none" />
+                <div className="absolute top-4 left-4 z-10">
+                  <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-wider uppercase bg-[#102B50]/85 text-[#FFF8E7] backdrop-blur-xs border border-white/20">
+                    {service.badge}
+                  </span>
+                </div>
+                <div className="absolute bottom-3 right-4 z-10 font-mono text-xs font-bold text-white/90 drop-shadow-sm">
+                  SPEC // {service.number}
+                </div>
+              </ClipReveal>
 
             {/* Card Content Beneath Image */}
             <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
@@ -144,12 +146,13 @@ export const EpcServicesSection: React.FC = () => {
                 </span>
               </div>
             </div>
-          </div>
+            </SpotlightCard>
+          </StaggerItem>
         ))}
-      </div>
+      </StaggerGrid>
 
       {/* 4. Complete Four Service Categories (Text List / Grid) */}
-      <div className="mt-16 sm:mt-20 p-8 sm:p-10 lg:p-12 rounded-[24px] bg-[#FFF8E7] border border-[#E8D8A5] shadow-xs relative overflow-hidden">
+      <Reveal className="mt-16 sm:mt-20 p-8 sm:p-10 lg:p-12 rounded-[24px] bg-[#FFF8E7] border border-[#E8D8A5] shadow-xs relative overflow-hidden">
         <div className="relative z-10 max-w-3xl space-y-3 mb-8">
           <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[#102B50] tracking-tight">
             Our Four Core Solar Service Categories
@@ -160,9 +163,9 @@ export const EpcServicesSection: React.FC = () => {
         </div>
 
         {/* 4-Column Clean Grid */}
-        <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <StaggerGrid className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" staggerDelay={0.07}>
           {TEXT_CATEGORIES.map((cat) => (
-            <div
+            <StaggerItem
               key={cat.number}
               className="p-5 rounded-2xl bg-[#FFF0B8]/60 border border-[#E8D8A5] hover:border-[#FFC928] transition-colors space-y-3"
             >
@@ -172,9 +175,9 @@ export const EpcServicesSection: React.FC = () => {
               <p className="text-xs sm:text-sm text-[#536171] leading-relaxed font-normal">
                 {cat.scope}
               </p>
-            </div>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerGrid>
 
         {/* Contextual Internal Link to Solutions Hub */}
         <div className="relative z-10 mt-8 pt-6 border-t border-[#E8D8A5]/60 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -188,7 +191,7 @@ export const EpcServicesSection: React.FC = () => {
             <span>Explore Detailed Solar Solutions</span>
           </Link>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 };

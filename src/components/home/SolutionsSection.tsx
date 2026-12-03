@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import ImagePlaceholder from "@/components/ui/ImagePlaceholder";
+import { Reveal, ClipReveal } from "@/components/motion/MotionPrimitives";
 
 interface SolutionItem {
   id: string;
@@ -66,7 +67,7 @@ export const SolutionsSection: React.FC = () => {
   return (
     <section id="solutions" className="py-16 sm:py-24 lg:py-32 border-b border-[var(--border-light)] relative">
       {/* Section Header */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
+      <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
         {/* Left: Headline */}
         <div className="lg:col-span-7">
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight leading-[1.12]">
@@ -80,7 +81,7 @@ export const SolutionsSection: React.FC = () => {
             Every installation is planned around the physical architecture of the property, its energy consumption profile, available space, and specific operational goals.
           </p>
         </div>
-      </div>
+      </Reveal>
 
       {/* Editorial Solutions List (Vertical Stack) */}
       <div className="divide-y divide-[var(--border-light)] border-t border-b border-[var(--border-light)]">
@@ -136,7 +137,7 @@ export const SolutionsSection: React.FC = () => {
               {/* Column 3: Photographic Image or Fallback */}
               <div className="lg:col-span-5">
                 {item.imageSrc ? (
-                  <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden border border-[#E8D8A5] shadow-xs bg-[#FFF0B8]/40">
+                  <ClipReveal className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden border border-[#E8D8A5] shadow-xs bg-[#FFF0B8]/40">
                     <Image
                       src={item.imageSrc}
                       alt={item.imageAlt || item.title}
@@ -144,7 +145,7 @@ export const SolutionsSection: React.FC = () => {
                       sizes="(max-width: 1024px) 100vw, 450px"
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
-                  </div>
+                  </ClipReveal>
                 ) : (
                   <ImagePlaceholder
                     aspectRatio={item.imageAspect}

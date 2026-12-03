@@ -4,6 +4,7 @@ import Image from "next/image";
 import Container from "@/components/ui/Container";
 import ConsultationForm from "@/components/contact/ConsultationForm";
 import JsonLd from "@/components/seo/JsonLd";
+import { HeroEntrance } from "@/components/motion/MotionPrimitives";
 import { SITE_CONFIG } from "@/data/site";
 import { getBreadcrumbSchema } from "@/lib/schema";
 
@@ -46,12 +47,12 @@ export default function ContactPage() {
   ]);
 
   return (
-    <main className="min-h-screen pt-28 pb-20 bg-[#FFF8E7] text-[#102B50]">
+    <main className="min-h-screen pt-28 pb-20 bg-transparent text-[#102B50]">
       <JsonLd data={breadcrumbSchema} />
 
       <section className="py-8 sm:py-12">
         <Container size="default">
-          <div className="bg-white border border-[#E8D8A5] rounded-3xl p-4 sm:p-6 lg:p-8 shadow-sm">
+          <HeroEntrance className="bg-white border border-[#E8D8A5] rounded-3xl p-4 sm:p-6 lg:p-8 shadow-sm">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-stretch">
               {/* Left Column: Solar Family Photograph */}
               <div className="lg:col-span-6 relative min-h-[240px] sm:min-h-[320px] lg:min-h-[500px] rounded-2xl overflow-hidden bg-[#FFF0B8]/40">
@@ -84,7 +85,7 @@ export default function ContactPage() {
                 </div>
               </div>
             </div>
-          </div>
+          </HeroEntrance>
         </Container>
       </section>
     </main>

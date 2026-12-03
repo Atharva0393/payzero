@@ -1,5 +1,6 @@
 import React from "react";
 import ImagePlaceholder from "@/components/ui/ImagePlaceholder";
+import { Reveal } from "@/components/motion/MotionPrimitives";
 
 interface TestimonialData {
   quote: string;
@@ -31,7 +32,7 @@ export const TestimonialSection: React.FC = () => {
   return (
     <section id="perspective" className="py-16 sm:py-24 lg:py-32 border-b border-[var(--border-light)] bg-[var(--bg-surface)] relative">
       {/* Section Header */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
+      <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
         {/* Left: Headline */}
         <div className="lg:col-span-7">
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight leading-[1.12]">
@@ -45,7 +46,7 @@ export const TestimonialSection: React.FC = () => {
             Major energy investments require clarity, communication, and confidence throughout every stage of the project.
           </p>
         </div>
-      </div>
+      </Reveal>
 
       {/* Main Testimonial Split Composition */}
       <div className="border-t border-[var(--border-light)] pt-12 sm:pt-16">

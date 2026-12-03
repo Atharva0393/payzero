@@ -6,6 +6,7 @@ import Button from "@/components/ui/Button";
 import Logo from "@/components/layout/Logo";
 import MissionVisionSection from "@/components/about/MissionVisionSection";
 import JsonLd from "@/components/seo/JsonLd";
+import { HeroEntrance, ImageReveal } from "@/components/motion/MotionPrimitives";
 import { SITE_CONFIG } from "@/data/site";
 import { getBreadcrumbSchema } from "@/lib/schema";
 
@@ -198,7 +199,7 @@ export default function AboutPage() {
   ]);
 
   return (
-    <main className="min-h-screen pt-28 pb-16 bg-[#FFF8E7] text-[#102B50]">
+    <main className="min-h-screen pt-28 pb-16 bg-transparent text-[#102B50]">
       <JsonLd data={breadcrumbSchema} />
       {/* ========================================================
           SECTION 1 — Editorial Hero
@@ -207,7 +208,7 @@ export default function AboutPage() {
         <Container size="default">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Left Column: Editorial Content */}
-            <div className="lg:col-span-7 space-y-6 sm:space-y-8">
+            <HeroEntrance className="lg:col-span-7 space-y-6 sm:space-y-8">
               {/* Headline */}
               <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#102B50] leading-[1.08]">
                 Engineering a{" "}
@@ -259,10 +260,10 @@ export default function AboutPage() {
                   <span>10+ Years Experience</span>
                 </div>
               </div>
-            </div>
+            </HeroEntrance>
 
             {/* Right Column: High-Quality Installation Photography */}
-            <div className="lg:col-span-5 relative">
+            <ImageReveal immediate delay={0.12} className="lg:col-span-5 relative">
               <div className="relative rounded-[24px] overflow-hidden border border-[#E8D8A5] shadow-xl bg-[#FFF0B8] aspect-[4/3] group">
                 <Image
                   src="/about/residential-solar-architecture.webp"
@@ -287,7 +288,7 @@ export default function AboutPage() {
                   </span>
                 </div>
               </div>
-            </div>
+            </ImageReveal>
           </div>
         </Container>
       </section>

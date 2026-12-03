@@ -1,50 +1,57 @@
 import React from "react";
+import { Reveal, StaggerGrid, StaggerItem } from "@/components/motion/MotionPrimitives";
 
-const METRICS = [
+interface CapabilityHighlight {
+  code: string;
+  label: string;
+  detail: string;
+}
+
+const CAPABILITY_HIGHLIGHTS: CapabilityHighlight[] = [
   {
-    value: "99.98%",
-    label: "Grid Synchronization Uptime",
-    detail: "Sub-millisecond microgrid failover switch",
+    code: "TURNKEY EPC",
+    label: "End-to-End Execution",
+    detail: "Site survey, design, procurement, and commissioning",
   },
   {
-    value: "< 4.8 YRS",
-    label: "Capital Payback Window",
-    detail: "Accelerated depreciation & ITC tax optimized",
+    code: "CUSTOM FIT",
+    label: "Property-Specific Sizing",
+    detail: "Engineered around roof geometry and load profile",
   },
   {
-    value: "450+ MW",
-    label: "Under Active Management",
-    detail: "Commercial rooftops & ground arrays",
+    code: "TIER-1 SPEC",
+    label: "Quality Components",
+    detail: "High-efficiency modules and certified balance of system",
   },
   {
-    value: "25-YEAR",
-    label: "Linear Output Warranty",
-    detail: "Guaranteed 88% generation retention",
+    code: "FULL SUPPORT",
+    label: "Net Metering & Subsidy",
+    detail: "Structured guidance for utility approvals and compliance",
   },
 ];
 
 export const MetricsBar: React.FC = () => {
   return (
-    <div className="my-12 sm:my-16 rounded-[20px] bg-[var(--bg-surface)] border border-[var(--border-light)] p-8 sm:p-10 lg:p-12 shadow-[0_4px_20px_rgba(16,43,80,0.05)]">
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-6 lg:gap-0 lg:divide-x lg:divide-[var(--border-light)] items-center">
-        {METRICS.map((metric, i) => (
-          <div
+    <Reveal className="my-12 sm:my-16 rounded-[20px] bg-[var(--bg-surface)] border border-[var(--border-light)] p-8 sm:p-10 lg:p-12 shadow-[0_4px_20px_rgba(16,43,80,0.05)]">
+      <StaggerGrid className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-6 lg:gap-0 lg:divide-x lg:divide-[var(--border-light)] items-center" staggerDelay={0.08}>
+        {CAPABILITY_HIGHLIGHTS.map((item, i) => (
+          <StaggerItem
             key={i}
             className="flex flex-col items-center text-center space-y-2.5 px-2 sm:px-4 lg:px-6 xl:px-8"
           >
-            <div className="font-mono text-3xl sm:text-4xl font-extrabold text-[var(--text-primary)] tracking-tight leading-none">
-              {metric.value}
+            <div className="font-mono text-xl sm:text-2xl font-extrabold text-[var(--text-primary)] tracking-tight leading-none">
+              {item.code}
             </div>
             <div className="text-sm font-bold text-[var(--text-primary)] tracking-tight">
-              {metric.label}
+              {item.label}
             </div>
             <div className="text-xs sm:text-[13px] text-[var(--text-secondary)] leading-relaxed max-w-[240px]">
-              {metric.detail}
+              {item.detail}
             </div>
-          </div>
+          </StaggerItem>
         ))}
-      </div>
-    </div>
+      </StaggerGrid>
+    </Reveal>
   );
 };
 

@@ -3,6 +3,8 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { AnimatePresence, motion } from "motion/react";
+import { EASE_OUT_EXPO } from "@/lib/motion";
 import Container from "@/components/ui/Container";
 import { LimelightNav, NavItem } from "@/components/ui/limelight-nav";
 import Logo from "@/components/layout/Logo";
@@ -191,42 +193,50 @@ export const Header: React.FC = () => {
         </div>
 
         {/* Mobile Navigation Drawer */}
-        {isMobileMenuOpen && (
-          <div className="md:hidden pt-4 pb-4 border border-[#E8D8A5] mt-4 space-y-4 bg-[#FFF8E7]/95 backdrop-blur-xl rounded-xl p-4 animate-in fade-in duration-200 text-[#102B50] shadow-xl">
-            <div className="flex items-center justify-between pb-3 border-b border-[#E8D8A5]/60">
-              <Logo
-                variant="navy"
-                size="sm"
-                imageClassName="h-8 w-auto"
-                onClick={() => setIsMobileMenuOpen(false)}
-              />
-              <span className="text-[10px] font-mono tracking-widest uppercase text-[#536171] font-semibold">
-                Solar Energy Expert
-              </span>
-            </div>
-            <nav className="flex flex-col space-y-3">
-              {NAV_ITEMS.map((link) => (
+        <AnimatePresence>
+          {isMobileMenuOpen && (
+            <motion.div
+              initial={{ opacity: 0, y: -8, scale: 0.98 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -8, scale: 0.98 }}
+              transition={{ duration: 0.22, ease: EASE_OUT_EXPO }}
+              className="md:hidden pt-4 pb-4 border border-[#E8D8A5] mt-4 space-y-4 bg-[#FFF8E7]/95 backdrop-blur-xl rounded-xl p-4 text-[#102B50] shadow-xl origin-top"
+            >
+              <div className="flex items-center justify-between pb-3 border-b border-[#E8D8A5]/60">
+                <Logo
+                  variant="navy"
+                  size="sm"
+                  imageClassName="h-8 w-auto"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                />
+                <span className="text-[10px] font-mono tracking-widest uppercase text-[#536171] font-semibold">
+                  Solar Energy Expert
+                </span>
+              </div>
+              <nav className="flex flex-col space-y-3">
+                {NAV_ITEMS.map((link) => (
+                  <Link
+                    key={link.id}
+                    href={link.href || "#"}
+                    className="text-base font-semibold text-[#102B50] hover:text-[#EAA900] py-1 transition-colors duration-150"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </nav>
+              <div className="pt-2">
                 <Link
-                  key={link.id}
-                  href={link.href || "#"}
-                  className="text-base font-semibold text-[#102B50] hover:text-[#EAA900] py-1"
+                  href="/contact"
+                  className="inline-flex items-center justify-center gap-2 w-full px-5 py-2.5 text-sm font-semibold text-white bg-[#102B50] hover:bg-[#0B1F3A] active:scale-[0.99] rounded-full transition-all duration-200 shadow-md"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
-                  {link.label}
+                  <span>Get a Consultation</span>
                 </Link>
-              ))}
-            </nav>
-            <div className="pt-2">
-              <Link
-                href="/contact"
-                className="inline-flex items-center justify-center gap-2 w-full px-5 py-2.5 text-sm font-semibold text-white bg-[#102B50] hover:bg-[#0B1F3A] rounded-full transition-all shadow-md"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                <span>Get a Consultation</span>
-              </Link>
-            </div>
-          </div>
-        )}
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </Container>
     </header>
   );

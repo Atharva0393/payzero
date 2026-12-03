@@ -1,4 +1,5 @@
 import React from "react";
+import { Reveal, StaggerGrid, StaggerItem } from "@/components/motion/MotionPrimitives";
 
 const PRINCIPLES = [
   {
@@ -30,25 +31,25 @@ export const ApproachSection: React.FC = () => {
       {/* Top Editorial Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20 lg:mb-24">
         {/* Left: Large Headline */}
-        <div className="lg:col-span-7">
+        <Reveal className="lg:col-span-7" distance={18}>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight leading-[1.12]">
             Solar Energy Designed as Long-Term Infrastructure.
           </h2>
-        </div>
+        </Reveal>
 
         {/* Right: Concise Positioning Paragraph */}
-        <div className="lg:col-span-5 lg:pt-1">
+        <Reveal className="lg:col-span-5 lg:pt-1" delay={0.1} distance={18}>
           <p className="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed font-normal">
             Every property requires a tailored energy strategy. We evaluate physical architecture, energy demand patterns, and operational goals to deliver purpose-built solar systems engineered for durability.
           </p>
-        </div>
+        </Reveal>
       </div>
 
       {/* Horizontal Principles Row with Thin Architectural Dividers */}
       <div className="border-t border-[var(--border-light)] pt-12 sm:pt-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 lg:gap-12">
+        <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 lg:gap-12">
           {PRINCIPLES.map((item, index) => (
-            <div
+            <StaggerItem
               key={item.number}
               className={`space-y-3 ${
                 index !== PRINCIPLES.length - 1
@@ -62,9 +63,9 @@ export const ApproachSection: React.FC = () => {
               <p className="text-sm text-[var(--text-secondary)] leading-relaxed">
                 {item.description}
               </p>
-            </div>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerGrid>
       </div>
     </section>
   );

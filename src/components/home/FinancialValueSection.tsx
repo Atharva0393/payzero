@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import Button from "@/components/ui/Button";
+import { Reveal, StaggerGrid, StaggerItem } from "@/components/motion/MotionPrimitives";
 
 interface EvaluationFactor {
   code: string;
@@ -66,7 +67,7 @@ export const FinancialValueSection: React.FC = () => {
 
       <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center px-6 sm:px-10 lg:px-12">
         {/* Left Column: Editorial Headline, Explanation & Actions */}
-        <div className="lg:col-span-6 space-y-8">
+        <Reveal className="lg:col-span-6 space-y-8" distance={20}>
           {/* Headline */}
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
             Energy Is a Long-Term Cost. Design It Accordingly.
@@ -123,10 +124,10 @@ export const FinancialValueSection: React.FC = () => {
               </svg>
             </Link>
           </div>
-        </div>
+        </Reveal>
 
         {/* Right Column: Conceptual Financial Model Visualization */}
-        <div className="lg:col-span-6 relative">
+        <Reveal className="lg:col-span-6 relative" delay={0.12} distance={20}>
           <div className="bg-[#FFFFFF] border border-[#E8D8A5] rounded-[var(--radius-lg)] p-6 sm:p-8 space-y-6 shadow-xl">
             {/* Top Frame Header */}
             <div className="flex items-center justify-between pb-5 border-b border-[#E8D8A5] font-mono text-[10px] tracking-widest text-[#536171] uppercase">
@@ -140,9 +141,9 @@ export const FinancialValueSection: React.FC = () => {
             </div>
 
             {/* Step-by-Step Conceptual Framework */}
-            <div className="space-y-4">
+            <StaggerGrid className="space-y-4" staggerDelay={0.07}>
               {CONCEPTUAL_MODEL_STEPS.map((item) => (
-                <div
+                <StaggerItem
                   key={item.step}
                   className="p-4 bg-[#FFF8E7] border border-[#E8D8A5] rounded-[var(--radius-md)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition-colors duration-200 hover:border-[#FFC928]"
                 >
@@ -159,9 +160,9 @@ export const FinancialValueSection: React.FC = () => {
                   <div className="font-mono text-xs font-bold text-[#102B50] bg-[#FFF0B8] px-3 py-1.5 rounded-[var(--radius-sm)] border border-[#E8D8A5] text-right">
                     {item.value}
                   </div>
-                </div>
+                </StaggerItem>
               ))}
-            </div>
+            </StaggerGrid>
 
             {/* Conceptual Value Flow Diagram */}
             <div className="pt-4 border-t border-[#E8D8A5] space-y-3">
@@ -189,7 +190,7 @@ export const FinancialValueSection: React.FC = () => {
               * FINANCIAL MODELS COMPUTED POST PHYSICAL & ELECTRICAL SITE AUDIT
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

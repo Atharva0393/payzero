@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Container from "@/components/ui/Container";
 import ProcessSection from "@/components/home/ProcessSection";
 import JsonLd from "@/components/seo/JsonLd";
+import { HeroEntrance } from "@/components/motion/MotionPrimitives";
 import { SITE_CONFIG } from "@/data/site";
 import { getEpcProcessServiceSchema, getBreadcrumbSchema } from "@/lib/schema";
 
@@ -46,20 +47,20 @@ export default function HowItWorksPage() {
   ]);
 
   return (
-    <main className="min-h-screen pt-28 pb-20 bg-[#FFF8E7] text-[#102B50]">
+    <main className="min-h-screen pt-28 pb-20 bg-transparent text-[#102B50]">
       <JsonLd data={epcServiceSchema} />
       <JsonLd data={breadcrumbSchema} />
       {/* Header Banner */}
       <section className="py-16 sm:py-20 border-b border-[#E8D8A5]/40">
         <Container size="default">
-          <div className="max-w-3xl space-y-4">
+          <HeroEntrance className="max-w-3xl space-y-4">
             <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#102B50] leading-[1.08]">
               A Rigorous, 6-Step Turnkey Solar EPC Process.
             </h1>
             <p className="text-lg sm:text-xl text-[#536171] leading-relaxed font-normal">
               From initial site survey and 3D shadow analysis to precision installation, MSEDCL net metering assistance, and government subsidy assistance, we manage every phase under one roof.
             </p>
-          </div>
+          </HeroEntrance>
         </Container>
       </section>
 

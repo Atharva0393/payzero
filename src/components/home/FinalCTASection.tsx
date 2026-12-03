@@ -1,5 +1,6 @@
 import React from "react";
 import Button from "@/components/ui/Button";
+import { Reveal, SolarOrbitAccent } from "@/components/motion/MotionPrimitives";
 
 const CTA_CONFIG = {
   eyebrow: "START WITH PAYZERO",
@@ -18,10 +19,12 @@ export const FinalCTASection: React.FC = () => {
       id="contact"
       className="relative bg-[#FFF0B8] text-[#102B50] py-20 sm:py-28 lg:py-36 border border-[#E8D8A5] overflow-hidden rounded-[var(--radius-lg)] my-12 sm:my-16 shadow-xs"
     >
-      {/* Background technical architectural grid */}
+      {/* Background technical architectural grid & subtle solar orbit accents */}
       <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
+      <SolarOrbitAccent className="hidden sm:block absolute -right-28 -top-28 w-[360px] h-[360px]" />
+      <SolarOrbitAccent className="hidden sm:block absolute -left-28 -bottom-28 w-[300px] h-[300px]" />
 
-      <div className="relative z-10 max-w-4xl mx-auto text-center space-y-8 px-6 sm:px-10">
+      <Reveal className="relative z-10 max-w-4xl mx-auto text-center space-y-8 px-6 sm:px-10">
         {/* Large Editorial Headline */}
         <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12] max-w-3xl mx-auto">
           {CTA_CONFIG.headline}
@@ -67,7 +70,7 @@ export const FinalCTASection: React.FC = () => {
             {CTA_CONFIG.email}
           </a>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 };

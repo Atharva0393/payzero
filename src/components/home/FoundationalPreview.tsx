@@ -1,13 +1,19 @@
 import React from "react";
+import {
+  Reveal,
+  StaggerGrid,
+  StaggerItem,
+  SpotlightCard,
+} from "@/components/motion/MotionPrimitives";
 
 export interface PillarData {
   id: number;
   title: string;
   description: string;
-  progressPercent: string;
-  progressValue: string;
+  specLabel: string;
+  specValue: string;
   statusLabel: string;
-  countdownText: string;
+  badgeText: string;
 }
 
 const PILLARS: PillarData[] = [
@@ -15,31 +21,31 @@ const PILLARS: PillarData[] = [
     id: 1,
     title: "Utility-Grade Infrastructure",
     description:
-      "Tier-1 N-type solar cells integrated with industrial battery energy storage systems (BESS) designed for maximum energy density and severe thermal endurance.",
-    progressPercent: "98%",
-    progressValue: "98% Efficiency",
+      "Tier-1 N-type solar cells integrated with industrial battery energy storage systems (BESS) designed for high energy density and thermal endurance.",
+    specLabel: "ARCHITECTURE",
+    specValue: "Tier-1 N-Type & BESS",
     statusLabel: "Engineering Spec",
-    countdownText: "Grid Ready",
+    badgeText: "Grid Ready",
   },
   {
     id: 2,
     title: "Financial Yield Structuring",
     description:
-      "Zero-upfront capital structures, tax equity optimization, and direct power purchase agreements engineered to provide immediate positive cash flow.",
-    progressPercent: "100%",
-    progressValue: "Zero Upfront Capex",
-    statusLabel: "Capital Model",
-    countdownText: "Optimized Yield",
+      "Custom project sizing and structured capital planning designed around property load profiles, tariff structures, and long-term operating value.",
+    specLabel: "CAPITAL MODEL",
+    specValue: "Property-Specific Sizing",
+    statusLabel: "Financial Model",
+    badgeText: "Structured Yield",
   },
   {
     id: 3,
-    title: "Automated Telemetry & O&M",
+    title: "Telemetry & Asset O&M",
     description:
-      "Continuous inverter-level monitoring, predictive degradation analytics, and 24/7 rapid dispatch field support across all regional assets.",
-    progressPercent: "99.9%",
-    progressValue: "99.9% Telemetry",
+      "Inverter-level performance tracking, preventive maintenance workflows, and responsive regional field support across active installations.",
+    specLabel: "OPERATIONS",
+    specValue: "System Telemetry",
     statusLabel: "Operations & Fleet",
-    countdownText: "24/7 Monitoring",
+    badgeText: "Active Support",
   },
 ];
 
@@ -47,22 +53,23 @@ export const FoundationalPreview: React.FC = () => {
   return (
     <div className="py-20 md:py-28 space-y-16">
       {/* Section Header */}
-      <div className="max-w-3xl mx-auto text-center space-y-4">
+      <Reveal className="max-w-3xl mx-auto text-center space-y-4">
         <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-[var(--text-primary)] tracking-tight">
           Engineered for Durability. Structured for Capital Efficiency.
         </h2>
         <p className="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed font-normal">
           Payzero combines high-voltage electrical engineering with structured energy finance to deliver turnkey, grid-resilient power plants.
         </p>
-      </div>
+      </Reveal>
 
       {/* 3-Column Pillar Cards in warm yellow box format */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {PILLARS.map((pillar) => (
-          <div
-            key={pillar.id}
-            className="group relative p-7 sm:p-8 rounded-[20px] bg-[#FFF0B8] text-[#102B50] border border-[#E8D8A5] hover:border-[#FFC928] transition-all duration-300 hover:-translate-y-1 shadow-xs hover:shadow-md flex flex-col justify-between space-y-6 overflow-hidden"
-          >
+          <StaggerItem key={pillar.id} className="flex">
+            <SpotlightCard
+              spotlightColor="rgba(255, 201, 40, 0.25)"
+              className="group relative p-7 sm:p-8 rounded-[20px] bg-[#FFF0B8] text-[#102B50] border border-[#E8D8A5] hover:border-[#FFC928] transition-all duration-300 hover:-translate-y-1.5 shadow-xs hover:shadow-lg flex flex-col justify-between space-y-6 overflow-hidden w-full"
+            >
             {/* Subtle background technical grid */}
             <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
 
@@ -76,23 +83,18 @@ export const FoundationalPreview: React.FC = () => {
               </p>
             </div>
 
-            {/* Progress and Footer */}
+            {/* Specification Highlight and Footer */}
             <div className="relative z-10 space-y-5 pt-2">
-              <div className="space-y-2">
+              <div className="space-y-2.5">
                 <div className="flex items-center justify-between text-xs font-mono">
                   <span className="uppercase tracking-wider text-[#536171] font-semibold text-[11px]">
-                    PROGRESS
+                    {pillar.specLabel}
                   </span>
                   <span className="font-bold text-[#102B50] text-xs">
-                    {pillar.progressValue}
+                    {pillar.specValue}
                   </span>
                 </div>
-                <div className="w-full h-2 rounded-full bg-[#E8D8A5]/60 border border-[#E8D8A5] overflow-hidden p-0.5">
-                  <div
-                    className="h-full rounded-full bg-gradient-to-r from-[#EAA900] to-[#FFC928] transition-all duration-700 shadow-xs"
-                    style={{ width: pillar.progressPercent }}
-                  />
-                </div>
+                <div className="w-full h-1 rounded-full bg-gradient-to-r from-[#EAA900] via-[#FFC928] to-[#E8D8A5]/40" />
               </div>
 
               <div className="pt-4 border-t border-[#E8D8A5] flex items-center justify-between gap-3 text-xs font-mono">
@@ -101,13 +103,14 @@ export const FoundationalPreview: React.FC = () => {
                   <span>{pillar.statusLabel}</span>
                 </div>
                 <span className="border border-[#E8D8A5] px-3 py-1 rounded-full bg-[#FFF8E7] text-[10px] sm:text-[11px] font-bold text-[#102B50] tracking-wide shadow-2xs">
-                  {pillar.countdownText}
+                  {pillar.badgeText}
                 </span>
               </div>
             </div>
-          </div>
+            </SpotlightCard>
+          </StaggerItem>
         ))}
-      </div>
+      </StaggerGrid>
     </div>
   );
 };

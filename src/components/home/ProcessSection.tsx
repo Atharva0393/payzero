@@ -1,5 +1,7 @@
 import React from "react";
 import Link from "next/link";
+import { Reveal } from "@/components/motion/MotionPrimitives";
+import { StepStack, type Step } from "@/components/ui/step-stack";
 
 interface ProcessStep {
   number: string;
@@ -158,10 +160,53 @@ const PROCESS_STEPS: ProcessStep[] = [
 ];
 
 export const ProcessSection: React.FC = () => {
+  const steps: Step[] = PROCESS_STEPS.map((step, i) => ({
+    label: `Step ${i + 1} of ${PROCESS_STEPS.length}: ${step.title}. ${step.description}`,
+    content: (
+      <div className="h-full w-full bg-[var(--step-bg,#FFF8E7)] text-[var(--step-ink,#102B50)] [container-type:size] border border-[#E8D8A5]/80">
+        <div className="flex h-full flex-col px-[8cqw] pt-[9cqw] pb-[7cqw]">
+          {/* Top row: Big step numeral + Icon badge */}
+          <div className="flex items-start justify-between gap-4">
+            <span className="font-heading text-[26cqw] leading-[0.78] font-bold tracking-[-0.04em] text-[var(--step-accent,#EAA900)]">
+              {step.number}
+            </span>
+            <div className="flex items-center justify-center w-[16cqw] h-[16cqw] rounded-[4cqw] bg-[var(--step-ink,#102B50)] text-[var(--step-bg,#FFC928)] shadow-sm">
+              <div className="scale-75 sm:scale-90">{step.icon}</div>
+            </div>
+          </div>
+
+          {/* Title & Description */}
+          <span className="mt-auto font-heading text-[9.5cqw] leading-[1.06] font-bold tracking-tight">
+            {step.title}
+          </span>
+          <span className="mt-[2.5cqw] text-[4.5cqw] leading-[1.4] text-[var(--step-mute,#536171)]">
+            {step.description}
+          </span>
+
+          {/* 6-Segment Progress Bar */}
+          <span className="mt-[6cqw] flex gap-[1.5cqw]">
+            {PROCESS_STEPS.map((_, j) => (
+              <span
+                key={j}
+                className="h-[1.2cqw] flex-1 rounded-full"
+                style={{
+                  background:
+                    j <= i
+                      ? "var(--step-accent, #EAA900)"
+                      : "var(--step-track, rgba(16,43,80,0.12))",
+                }}
+              />
+            ))}
+          </span>
+        </div>
+      </div>
+    ),
+  }));
+
   return (
     <section id="process" className="py-20 sm:py-28 lg:py-32 border-b border-[#E8D8A5]/60 relative">
       {/* Section Header */}
-      <div className="max-w-3xl mx-auto text-center space-y-4 mb-14 sm:mb-16 lg:mb-20">
+      <Reveal className="max-w-3xl mx-auto text-center space-y-4 mb-10 sm:mb-14">
         <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#102B50] tracking-tight leading-[1.12]">
           Our Work Process
         </h2>
@@ -169,50 +214,35 @@ export const ProcessSection: React.FC = () => {
         <p className="text-base sm:text-lg text-[#536171] leading-relaxed font-normal max-w-2xl mx-auto">
           From your first consultation to a fully operational solar system, we manage every step with precision, transparency, and expert guidance.
         </p>
-      </div>
+      </Reveal>
 
-      {/* Six Process Cards Grid (3 Columns on Desktop, 2 on Tablet, 1 on Mobile) */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-        {PROCESS_STEPS.map((step) => (
-          <div
-            key={step.number}
-            className="group relative flex flex-col items-center text-center p-8 sm:p-10 rounded-[24px] bg-white border border-[#E8D8A5]/80 hover:border-[#FFC928] shadow-xs hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden"
-          >
-            {/* Subtle Top Accent on Hover */}
-            <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-[#FFC928] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-
-            {/* Icon Container with Step Badge */}
-            <div className="relative mb-6">
-              <div className="flex items-center justify-center w-20 h-20 sm:w-22 sm:h-22 rounded-2xl bg-[#102B50] text-[#FFC928] shadow-md group-hover:scale-105 group-hover:bg-[#0B1F3A] transition-all duration-300">
-                {step.icon}
-              </div>
-              <span className="absolute -top-2 -right-2 flex items-center justify-center w-7 h-7 rounded-full bg-[#FFC928] text-[#102B50] font-mono font-bold text-xs shadow-md border-2 border-white">
-                {step.number}
-              </span>
-            </div>
-
-            {/* Title */}
-            <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#102B50] tracking-tight group-hover:text-[#EAA900] transition-colors duration-200">
-              {step.title}
-            </h3>
-
-            {/* Description */}
-            <p className="mt-3 text-sm sm:text-base text-[#536171] leading-relaxed max-w-xs font-normal">
-              {step.description}
-            </p>
-          </div>
-        ))}
-      </div>
+      {/* Interactive Scroll-Driven 6-Step Deck */}
+      <StepStack
+        steps={steps}
+        marquee="Our Work Process"
+        length={2.8}
+        aspect={1.06}
+        tint="#FFC928"
+        tintInk="#102B50"
+        curl={100}
+        bounce={0.5}
+        panelClassName="rounded-[24px] sm:rounded-[28px] border border-[#E8D8A5]/50 shadow-2xl"
+        marqueeClassName="font-heading text-[clamp(3.2rem,8vw,8rem)] leading-none font-bold tracking-tight text-white/90"
+      >
+        <div className="absolute inset-0 bg-[#0B1F3A]" />
+        <div className="absolute inset-0 bg-grid-pattern-dark opacity-45 pointer-events-none" />
+        <div className="absolute inset-x-[-20%] bottom-0 h-[70svh] bg-[radial-gradient(50%_60%_at_50%_100%,rgba(255,201,40,0.28),rgba(234,169,0,0.08)_50%,transparent_80%)] pointer-events-none" />
+      </StepStack>
 
       {/* Action / Next Step Link */}
-      <div className="mt-12 sm:mt-16 text-center">
+      <Reveal className="mt-12 sm:mt-16 text-center" delay={0.1}>
         <Link
           href="/contact"
-          className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#102B50] text-white hover:bg-[#0B1F3A] text-sm font-semibold transition-all duration-200 shadow-md hover:shadow-lg group"
+          className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#102B50] text-white hover:bg-[#0B1F3A] hover:-translate-y-0.5 active:scale-[0.98] text-sm font-semibold transition-all duration-200 shadow-md hover:shadow-lg group"
         >
           <span>Schedule a Free Site Survey</span>
         </Link>
-      </div>
+      </Reveal>
     </section>
   );
 };

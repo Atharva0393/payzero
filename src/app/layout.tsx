@@ -8,6 +8,9 @@ import "@fontsource/open-sauce-sans/600-italic.css";
 import "@fontsource/open-sauce-sans/700.css";
 import "@fontsource/open-sauce-sans/800.css";
 import "./globals.css";
+import { MotionProvider, PageTransition } from "@/components/motion/MotionPrimitives";
+import { SmoothScrollProvider, ScrollProgressBar } from "@/components/motion/SmoothScrollProvider";
+import { SolarGlowBackground } from "@/components/ui/background-components";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import FloatingContactSidebar from "@/components/layout/FloatingContactSidebar";
@@ -109,12 +112,22 @@ export default function RootLayout({
         <JsonLd data={websiteSchema} />
         <JsonLd data={organizationSchema} />
       </head>
-      <body className="min-h-screen flex flex-col bg-[var(--bg-primary)] text-[var(--text-primary)] font-primary">
-        <SolarCursor />
-        <Header />
-        <FloatingContactSidebar />
-        <main className="flex-1 w-full">{children}</main>
-        <Footer />
+      <body className="min-h-screen flex flex-col bg-[var(--bg-primary)] text-[var(--text-primary)] font-primary relative">
+        <MotionProvider>
+          <SmoothScrollProvider>
+            <SolarGlowBackground />
+            <ScrollProgressBar />
+            <SolarCursor />
+            <Header />
+            <FloatingContactSidebar />
+            <main className="relative z-10 flex-1 w-full">
+              <PageTransition>{children}</PageTransition>
+            </main>
+            <div className="relative z-10">
+              <Footer />
+            </div>
+          </SmoothScrollProvider>
+        </MotionProvider>
       </body>
     </html>
   );

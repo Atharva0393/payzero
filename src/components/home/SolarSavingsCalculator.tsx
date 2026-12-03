@@ -9,6 +9,7 @@ import {
   type CalculationResult,
 } from "./solar-calculator/solar-calculator-model";
 import SolarSavingsInformation from "./solar-calculator/SolarSavingsInformation";
+import { Reveal } from "@/components/motion/MotionPrimitives";
 
 export const SolarSavingsCalculator: React.FC = () => {
   const pinInputId = useId();
@@ -91,7 +92,7 @@ export const SolarSavingsCalculator: React.FC = () => {
         {/* ==========================================================
             SECTION 1: Calculator Introduction and Interactive Inputs
             ========================================================== */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+        <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start" amount="some">
           {/* Left Column: Introduction & Solar Expert Card */}
           <div className="lg:col-span-5 space-y-6 sm:space-y-8">
             <div className="space-y-4">
@@ -271,7 +272,7 @@ export const SolarSavingsCalculator: React.FC = () => {
               </div>
             </form>
           </div>
-        </div>
+        </Reveal>
 
         {/* ==========================================================
             SECTION 2 & 3: Solar Calculation Results & Environmental Impact
