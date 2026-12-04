@@ -90,10 +90,10 @@ export const SITE_CONFIG: SiteConfig = {
     alt: "Payzero – Solar Energy Expert",
   },
   navLinks: [
-    { label: "Solutions", href: "/solutions" },
+    { label: "About", href: "/about" },
     { label: "How It Works", href: "/how-it-works" },
     { label: "Projects", href: "/projects" },
-    { label: "About", href: "/about" },
+    { label: "Solutions", href: "/solutions" },
   ],
   cta: {
     primary: "Get a Consultation",

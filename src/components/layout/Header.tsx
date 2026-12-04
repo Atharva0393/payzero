@@ -10,10 +10,10 @@ import { LimelightNav, NavItem } from "@/components/ui/limelight-nav";
 import Logo from "@/components/layout/Logo";
 
 const NAV_ITEMS: NavItem[] = [
-  { id: "solutions", label: "Solutions", href: "/solutions" },
+  { id: "about", label: "About", href: "/about" },
   { id: "process", label: "How It Works", href: "/how-it-works" },
   { id: "projects", label: "Projects", href: "/projects" },
-  { id: "about", label: "About", href: "/about" },
+  { id: "solutions", label: "Solutions", href: "/solutions" },
 ];
 
 export const Header: React.FC = () => {
@@ -28,7 +28,7 @@ export const Header: React.FC = () => {
       const scrollY = window.scrollY;
       setIsScrolled(scrollY > 20);
 
-      if (pathname === "/solutions") {
+      if (pathname === "/about") {
         setActiveSectionIndex(0);
         setIsDarkSection(false);
         return;
@@ -43,7 +43,7 @@ export const Header: React.FC = () => {
         setIsDarkSection(false);
         return;
       }
-      if (pathname === "/about") {
+      if (pathname === "/solutions") {
         setActiveSectionIndex(3);
         setIsDarkSection(false);
         return;

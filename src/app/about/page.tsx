@@ -5,6 +5,7 @@ import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import Logo from "@/components/layout/Logo";
 import MissionVisionSection from "@/components/about/MissionVisionSection";
+import LeadershipSection from "@/components/about/LeadershipSection";
 import JsonLd from "@/components/seo/JsonLd";
 import { HeroEntrance, ImageReveal } from "@/components/motion/MotionPrimitives";
 import { SITE_CONFIG } from "@/data/site";
@@ -608,6 +609,11 @@ export default function AboutPage() {
           SECTION 6 — Mission & Vision
           ======================================================== */}
       <MissionVisionSection />
+
+      {/* ========================================================
+          SECTION 6B — Leadership
+          ======================================================== */}
+      <LeadershipSection />
 
       {/* ========================================================
           SECTION 7 — Why Payzero
