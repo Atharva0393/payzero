@@ -97,9 +97,9 @@ export const Header: React.FC = () => {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 w-full py-4 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 w-full py-2.5 transition-all duration-300 ${
         !isScrolled
-          ? "bg-gradient-to-b from-black/50 via-black/10 to-transparent py-5"
+          ? "bg-gradient-to-b from-black/50 via-black/10 to-transparent py-3.5"
           : isDarkSection
           ? "bg-[#102B50]/30 backdrop-blur-md border-b border-[#FFC928]/15 shadow-xs"
           : "bg-[#FFF8E7]/80 backdrop-blur-md border-b border-[#E8D8A5]/60 shadow-xs"
@@ -112,10 +112,10 @@ export const Header: React.FC = () => {
             <Logo
               variant={isDarkSection ? "white" : "navy"}
               size="custom"
-              width={73}
-              height={53}
+              width={124}
+              height={90}
               priority={true}
-              imageClassName="h-11 sm:h-[53px] w-auto"
+              imageClassName="h-[72px] sm:h-[90px] w-auto"
               className="transition-transform duration-300 group-hover:scale-[1.02]"
             />
           </div>
