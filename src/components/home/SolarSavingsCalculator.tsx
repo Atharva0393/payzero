@@ -28,7 +28,7 @@ export const SolarSavingsCalculator: React.FC = () => {
 
   // Computed results from centralised calculation engine
   const [results, setResults] = useState<CalculationResult>(() =>
-    calculateSolarPotential(2500, "431008")
+    calculateSolarPotential(3800, "431008")
   );
 
   // Smoothly scroll to the results section when calculate is triggered
