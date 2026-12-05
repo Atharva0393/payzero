@@ -18,7 +18,7 @@ export const SolarSavingsCalculator: React.FC = () => {
 
   // User input states
   const [pinCode, setPinCode] = useState<string>("431008"); // Default to Chhatrapati Sambhajinagar PIN
-  const [monthlyBill, setMonthlyBill] = useState<number>(2500);
+  const [monthlyBill, setMonthlyBill] = useState<number>(3800);
   const [pinTouched, setPinTouched] = useState<boolean>(false);
   const [hasCalculated, setHasCalculated] = useState<boolean>(true); // Pre-calculate initial state for immediate utility
   const [scrollTrigger, setScrollTrigger] = useState<number>(0);
